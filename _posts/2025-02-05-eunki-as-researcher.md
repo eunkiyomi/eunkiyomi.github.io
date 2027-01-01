@@ -49,7 +49,7 @@ body {
 
 **Eunki Joung**. I am a researcher working across Human-Computer Interaction (HCI) and Computer-Supported Cooperative Work (CSCW). 
 
-I was advised by Prof. Uichin Lee at the [Interactive Computing Lab](https://ic.kaist.ac.kr), KAIST, where I received an M.S. and B.S. in Computer Science. I am now applying for PhD programs (Fall 2027).
+I was advised by Prof. Uichin Lee at the [Interactive Computing Lab](https://ic.kaist.ac.kr), KAIST, where I received an M.S. and B.S. in Computer Science. **I am now applying for PhD programs (Fall 2027).**
 
 Please see my [CV](/assets/docs/Eunki_s_CV.pdf) and [projects](/projects).
 
@@ -58,10 +58,13 @@ My research aims to understand existing and build new sociotechnical systems for
 - How are the existing sociotechnical systems configured with such invisibility?
 - What should those sociotechnical systems look like, and how can we build them?
 
-I critically studied [Care Fish](/assets/docs/26-cscw-poster-care-fish.pdf), a technology probe of an AI scribe for social work document automation, discussing how it may reinforce an epistemic hierarchy that undervalues street-level discretion. 
-I designed and studied [Robotic Counseling Center](/assets/docs/25-cscw-rcc.pdf), a dedicated room with a counseling robot, discussing its potential as an active listener and how it is situated in the campus-wide mental healthcare infrastructure. 
+Recently, I examined *technology-mediated care ecologies in the Republic of Korea Army*, leading design workshops with conscripts who served as peer counselors and inviting their voices into discussions about care infrastructures for conscripts.
 
-My work has been presented at ACM CSCW and in workshops at ACM CHI and ACM CSCW.
+I also studied *[Care Fish](/assets/docs/26-cscw-poster-care-fish.pdf)*, a technology probe of an AI scribe for social work document automation, discussing how it may reinforce an epistemic hierarchy that undervalues street-level discretion. 
+
+I designed and studied *[Robotic Counseling Center](/assets/docs/25-cscw-rcc.pdf)*, a dedicated room with a counseling robot, discussing its potential as an active listener and how it is situated in the campus-wide mental healthcare infrastructure. 
+
+My work has appeared or been accepted at ACM CSCW, CHI, and IMWUT.
 
 I served on the Student & Minority Human Rights Committee of the Undergraduate Student Council and worked as a trained peer counselor at KAIST and Republic of Korea Army.
 
